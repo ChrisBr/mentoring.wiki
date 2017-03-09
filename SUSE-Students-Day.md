@@ -10,7 +10,7 @@ After welcoming the students and a short introduction round, it was time to show
 
 ![SUSE Jeopardy Quiz](https://pbs.twimg.com/media/C6Zgm2HWAAE4xKl.jpg:large)
 
-For a general company presentation, Thomas Schmitt organized a Jeopardy Quiz with questions about SUSE. The students successfully demonstrated their knowledge in questions like "What was the first version of S.u.S.E.?" (4.2) or "Who founded the Free Software Foundation?" (Richard Stallman). They were really ambitions in answering the questions as we handed out several prizes like a huge openSUSE plush chameleon.
+For a general company presentation, Thomas Schmidt organized a Jeopardy Quiz with questions about SUSE. The students successfully demonstrated their knowledge in questions like "What was the first version of S.u.S.E.?" (4.2) or "Who founded the Free Software Foundation?" (Richard Stallman). They were really ambitions in answering the questions as we handed out several prizes like a huge openSUSE plush chameleon.
 
 Because we think it's always interesting to hear former students talking about their career paths, we invited graduates of the Friedrich-Alexander University Erlangen and the University of Applied Science in Nuremberg, who are now employed in the Research & Development department. Engineers like Markus Meissner, who works as Project Manager in the Security team, talked about their studies, how they joined SUSE and what tasks and responsibilities they have nowadays.
 
