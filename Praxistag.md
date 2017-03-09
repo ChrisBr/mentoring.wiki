@@ -6,6 +6,8 @@ After welcoming the students and a short introduction round, it was time to show
 
 To present SUSE in general, Thomas Schmitt organized a Jeopary Quiz with questions about SUSE. The students successfully demonstrated their knowledge in questions like "What was the first version of S.u.S.E.?" (4.2) or "Who founded the Free Software Foundation?" (Richard Stallman). The students were really ambitions in answering the questions as we handed out some prizes after the quiz like a huge openSUSE chameleon stuffed animal.
 
-- Career development
-- HR
+While we think it's always interesting to hear former students talking about their career paths, we invited graduates of the Friedrich Alexander University Erlangen and University of Applied Science in Nuremberg, who work now in SUSE engineering. For instance
 
+The last official presentation was held by the Human Resources team who explained the hiring and recruiting process at SUSE. It was important to show how important onboarding for SUSE is and that it already starts before even joining the company. In addition they showed the different ways of career development and qualification at SUSE.
+
+Last but not least we want to say thank you to the University of Applied Science Nuremberg for organizing the student days and also to all the motivated students for joining.
